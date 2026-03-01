@@ -1,0 +1,3 @@
+INSERT INTO student VALUES (101,'Mike',76);
+INSERT INTO student VALUES (102,'Amy',88);
+INSERT INTO student VALUES (103,'Mike',95);
